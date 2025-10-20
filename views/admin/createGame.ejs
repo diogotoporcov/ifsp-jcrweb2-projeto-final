@@ -1,0 +1,9 @@
+<%- include("../partials/header", { title: "Index" }) %>
+
+<%- include("../partials/navbar", { isAuthenticated, isAdmin, useMarginBottom: true }) %>
+
+<%- include("partials/createGameForm" ) %>
+
+<script defer src="/js/admin/acceptRequest.js"></script>
+<script defer src="/js/admin/createGame.js"></script>
+<%- include("../partials/footer") %>

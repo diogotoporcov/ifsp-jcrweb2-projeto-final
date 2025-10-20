@@ -1,0 +1,55 @@
+<%- include("../partials/header", { title: "Index" }) %>
+
+<%- include("../partials/navbar", { isAuthenticated, isAdmin, useMarginBottom: true }) %>
+
+<h1 class="mb-4">Pending Requests:</h1>
+<div class="grid-container mb-5" style="width: 75%;">
+    <% if (!Array.isArray(pending) || pending.length === 0) { %>
+        <h1>NO REQUESTS FOUND</h1>
+    <% } else { %>
+        <% pending.forEach(request => { %>
+            <%- include("partials/request", request) %>
+        <% }); %>
+
+        <% const emptyCards = 4 - pending.length; %>
+        <% for (let i = 0; i < emptyCards; i++) { %>
+            <div class="game-card" style="height: 0;"></div>
+        <% } %>
+    <% } %>
+</div>
+
+<h1 class="mb-4">Accepted Requests:</h1>
+<div class="grid-container mb-5" style="width: 75%;">
+    <% if (!Array.isArray(accepted) || accepted.length === 0) { %>
+        <h1>NO REQUESTS FOUND</h1>
+    <% } else { %>
+        <% accepted.forEach(request => { %>
+            <%- include("partials/request", request) %>
+        <% }); %>
+
+        <% const emptyCards = 4 - accepted.length; %>
+        <% for (let i = 0; i < emptyCards; i++) { %>
+            <div class="game-card" style="height: 0;"></div>
+        <% } %>
+    <% } %>
+</div>
+
+<h1 class="mb-4">Rejected Requests:</h1>
+<div class="grid-container mb-5" style="width: 75%;">
+    <% if (!Array.isArray(rejected) || rejected.length === 0) { %>
+        <h1>NO REQUESTS FOUND</h1>
+    <% } else { %>
+        <% rejected.forEach(request => { %>
+            <%- include("partials/request", request) %>
+        <% }); %>
+
+        <% const emptyCards = 4 - rejected.length; %>
+        <% for (let i = 0; i < emptyCards; i++) { %>
+            <div class="game-card" style="height: 0;"></div>
+        <% } %>
+    <% } %>
+</div>
+
+
+<script src="/js/admin/rejectRequest.js"></script>
+<%- include("../partials/footer") %>

@@ -1,0 +1,56 @@
+<% if (isAuthenticated) { %>
+    <script src="/js/auth/logout.js"></script>
+<% } %>
+<script src="/js/search/gameSearch.js "></script>
+
+<nav class="navbar navbar-expand-lg navbar-light bg-light <%= useMarginBottom ? "mb-5" : ""%>" style="width: 100vw">
+    <a class="navbar-brand" href="/">G4A</a>
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav mr-auto">
+            <li class="nav-item dropdown active">
+                <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                    Games
+                </a>
+                <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+                    <a class="dropdown-item" href="/games/">All games</a>
+                    <a class="dropdown-item <%= isAuthenticated ? '' : 'disabled' %>" href="/games/?favorites=true">Liked games</a>
+                    <div class="dropdown-divider"></div>
+                    <a class="dropdown-item" href="/games/request/">Request game</a>
+                </div>
+
+            </li>
+            <% if (isAdmin) { %> <!-- isAdmin -->
+                <li class="nav-item dropdown active">
+                    <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                        Admin
+                    </a>
+                    <div class="dropdown-menu" aria-labelledby="navbarDropdown">
+                        <a class="dropdown-item" href="/admin/requests/">Game requests</a>
+                        <a class="dropdown-item" href="/admin/games/new">Add game</a>
+                        <div class="dropdown-divider"></div>
+                        <a class="dropdown-item" href="/admin/categories/new">Add category</a>
+                        <a class="dropdown-item" href="/admin/categories/edit">Edit categories</a>
+                    </div>
+
+                </li>
+            <% } %>
+        </ul>
+        <%- include("accessibilityButtons") %>
+        <form id="gameSearchForm" class="form-inline my-2 my-lg-0">
+            <input class="form-control mr-sm-2" type="search" placeholder="Search game" aria-label="Search">
+            <button class="btn btn-outline-success my-2 my-sm-0 mr-3" type="submit">Search</button>
+        </form>
+
+        <% if (isAuthenticated) { %> <!-- isAuthenticated -->
+            <a href="/"><button class="btn btn-outline-primary" type="button" id="logout-btn" onclick="logoutUser()">Logout</button></a>
+            <a href="/profile"><button class="btn btn-primary ml-2" type="button">Profile</button></a>
+        <% } else { %>
+            <a href="/login/"><button class="btn btn-outline-primary" type="button">Login</button></a>
+            <a href="/signup/"><button class="btn btn-primary ml-2" type="button">Signup</button></a>
+        <% } %>
+    </div>
+</nav>

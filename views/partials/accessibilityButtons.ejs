@@ -1,0 +1,127 @@
+<div class="form-check form-switch">
+    <input
+            class="form-check-input"
+            type="checkbox"
+            id="dyslexicToggle"
+            style="display: none; width: fit-content;"
+    >
+    <label class="form-check-label mr-2" for="dyslexicToggle" style="color: black">
+        <img src="/png/Dyslexia_symbol.png" alt="Toggle Dyslexic Font"
+             style="height: 1.5rem; transition: opacity 0.3s ease; opacity: .5; user-select: none; cursor: pointer;"
+             id="dyslexiaIcon"
+             tabindex="0"
+        >
+    </label>
+    <input
+            class="form-check-input"
+            type="checkbox"
+            id="themeToggle"
+            style="display: none;"
+    >
+    <label class="form-check-label mr-2" for="themeToggle" style="color: black">
+        <img src="/svg/light-theme-icon.svg" alt="Toggle Theme"
+             style="height: 1.5rem; transition: opacity 0.3s ease; user-select: none; cursor: pointer;"
+             id="themeIcon"
+             tabindex="0"
+        >
+    </label>
+</div>
+
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+        const toggle = document.getElementById('dyslexicToggle');
+        const styleId = 'dyslexic-font-style';
+        const icon = document.getElementById('dyslexiaIcon');
+
+        // Function to toggle dyslexic font
+        const applyDyslexicFont = (enable) => {
+            let styleTag = document.getElementById(styleId);
+            if (enable) {
+                if (!styleTag) {
+                    styleTag = document.createElement('style');
+                    styleTag.id = styleId;
+                    styleTag.textContent = `
+                        *, *::before, *::after {
+                            font-family: 'Open-Dyslexic', sans-serif !important;
+                            font-size: 0.94rem;
+                        }
+                    `;
+                    document.head.appendChild(styleTag);
+                }
+                icon.style.opacity = 1; // Full opacity when enabled
+            } else if (styleTag) {
+                styleTag.remove();
+                icon.style.opacity = 0.5; // 50% opacity when not enabled
+            }
+        };
+
+        // Initialize toggle state from localStorage
+        const useDyslexic = localStorage.getItem('useDyslexic') === 'true';
+        toggle.checked = useDyslexic;
+        applyDyslexicFont(useDyslexic);
+
+        // Add event listener for toggle change
+        toggle.addEventListener('change', () => {
+            const newValue = toggle.checked;
+            localStorage.setItem('useDyslexic', newValue.toString());
+            applyDyslexicFont(newValue);
+
+            console.log(`Dyslexic mode set to: ${newValue}`);
+        });
+
+        // Add keydown event listener to the icon to trigger toggle on "Enter" key press
+        icon.addEventListener('keydown', (event) => {
+            if (event.key === 'Enter') {
+                toggle.checked = !toggle.checked;
+                const newValue = toggle.checked;
+                localStorage.setItem('useDyslexic', newValue.toString());
+                applyDyslexicFont(newValue);
+                console.log(`Dyslexic mode set to: ${newValue}`);
+            }
+        });
+    });
+
+    document.addEventListener('DOMContentLoaded', () => {
+        const toggle = document.getElementById('themeToggle');
+        const icon = document.getElementById('themeIcon'); // Fix icon reference
+        const root = document.documentElement; // Access root element
+
+        // Get initial theme status from localStorage
+        const useTheme = localStorage.getItem('useTheme') === 'true';
+        toggle.checked = useTheme;
+
+        // Function to apply the theme based on the current state of the toggle
+        const applyTheme = (darktheme) => {
+            if (darktheme) {
+                root.style.setProperty('--background-clr', 'black');
+                root.style.setProperty('--text-clr', 'white');
+            } else {
+                root.style.setProperty('--background-clr', 'white');
+                root.style.setProperty('--text-clr', 'black');
+            }
+
+            // Change the icon based on the theme
+            icon.src = darktheme ? '/svg/light-theme-icon.svg' : '/svg/dark-theme-icon.svg';
+        };
+
+        // Initialize the theme
+        applyTheme(useTheme);
+
+        // Add event listener for toggle change
+        toggle.addEventListener('change', () => {
+            const newValue = toggle.checked;
+            localStorage.setItem('useTheme', newValue.toString());
+            applyTheme(newValue);
+        });
+
+        // Add keydown event listener to the icon to trigger toggle on "Enter" key press
+        icon.addEventListener('keydown', (event) => {
+            if (event.key === 'Enter') {
+                toggle.checked = !toggle.checked;
+                const newValue = toggle.checked;
+                localStorage.setItem('useTheme', newValue.toString());
+                applyTheme(newValue);
+            }
+        });
+    });
+</script>

@@ -1,0 +1,202 @@
+:root {
+    --background-clr: white;
+    --text-clr: black;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    background-color: var(--background-clr);
+    color: var(--text-clr);
+}
+
+.grid-container {
+    --max-columns: 4;
+    --column-min-width: 300px;
+    --column-gap: 2rem;
+
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(var(--column-min-width), 1fr));
+    max-width: calc(var(--column-min-width) * var(--max-columns) + var(--column-gap) * (var(--max-columns) - 1));
+    gap: var(--column-gap);
+    justify-content: center;
+}
+
+.game-card {
+    color: black;
+    background-color: white;
+    height: 450px;
+    border-radius: 1.25rem;
+    transition: scale 250ms ease;
+    position: relative;
+}
+
+.game-card:hover,
+.game-card:focus,
+.game-card:focus-within {
+    scale: 110%;
+}
+
+.game-card > figure {
+    height: 250px;
+    display: flex;
+    flex-direction: column;
+}
+
+.game-card .fig-img {
+    flex: 1;
+    width: 100%;
+    overflow: hidden;
+    user-select: none;
+}
+
+.game-card .fig-img img {
+    border-radius: .75rem;
+    height: 190px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.truncated-text-1 {
+    display: -webkit-box;
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.truncated-text-5 {
+    display: -webkit-box;
+    -webkit-line-clamp: 5;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+figure {
+    margin: 0;
+    padding: 0;
+}
+
+.game-card .game-title {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+    margin-top: 0.5rem;
+}
+
+.like-button-container {
+    position: absolute;
+    right: .5rem;
+    top: .5rem;
+}
+
+.like-button {
+    width: 3rem;
+    height: 3rem;
+    background-color: #939191;
+    border-radius: 50%;
+    cursor: pointer;
+    position: relative;
+    outline: white solid .5rem;
+    scale: 0.75;
+    transition: background-color 250ms ease;
+}
+
+.like-button:hover,
+.like-button:focus,
+.like-button:focus-within {
+    background-color: #4c4c4c;
+}
+
+.like-button.active {
+    background-color: #ecc606;
+}
+
+.like-button.active:hover,
+.like-button.active:focus,
+.like-button.active:focus-within {
+    background-color: #cca00b;
+}
+
+.like-button svg {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -45%);
+    fill: white;
+    width: 1.75rem;
+    height: auto;
+}
+
+.game-cover-full-width {
+    position: relative;
+}
+
+.game-cover-full-width > figcaption {
+    position: absolute;
+    top: 100%;
+    left: 1%;
+    transform: translateY(-100%);
+}
+
+.game-cover-full-width > .game-cover {
+    width: 100%;
+    aspect-ratio: 3.5/1;
+    min-height: 300px;
+    object-fit: cover;
+}
+
+.game-description {
+    margin: 0 80px;
+    max-width: 900px;
+    text-align: justify;
+}
+
+.game-description hr {
+    border: none;
+    border-top: 2px solid white;
+}
+
+.game-cover-full-width {
+    position: relative;
+    width: 100%;
+}
+
+.game-cover-full-width > figcaption {
+    position: absolute;
+    top: 100%;
+    left: 1%;
+    transform: translateY(-100%);
+}
+
+.game-cover-full-width > figcaption .game-category {
+    background-color: rgba(255, 255, 255, 0.15);
+    width: fit-content;
+    padding: .25rem 1rem ;
+    border-radius: .25rem;
+    transition: background-color 250ms ease;
+    color: white;
+    text-decoration: none;
+}
+
+.game-cover-full-width > figcaption .game-category:hover,
+.game-cover-full-width > figcaption .game-category:focus,
+.game-cover-full-width > figcaption .game-category:focus-within {
+    background-color: rgba(255, 255, 255, 0.25);
+}
+
+
+.game-cover-full-width > .game-cover {
+    width: 100%;
+    aspect-ratio: 3.5/1;
+    min-height: 300px;
+    object-fit: cover;
+}
+
+.search-options {
+    display: flex;
+    flex-direction: row;
+    gap: 2rem;
+}

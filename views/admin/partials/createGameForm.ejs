@@ -1,0 +1,40 @@
+<form id="createGameForm" style="width: 100%; max-width: 600px; padding-left: 50px; padding-right: 50px;">
+    <h2>Create a New Game</h2>
+
+    <div class="form-group">
+        <label for="titleInput">Title</label>
+        <input type="text" class="form-control" id="titleInput" name="title" placeholder="Enter game title" value="<%= title %>" required>
+    </div>
+
+    <div class="form-group">
+        <label for="descriptionInput">Description</label>
+        <textarea class="form-control" id="descriptionInput" name="description" rows="4" placeholder="Enter game description" required></textarea>
+    </div>
+
+    <div class="form-group">
+        <label for="categoryIdInput">Category</label>
+        <select class="form-control" id="categoryIdInput" name="categoryId" required>
+            <option value="" disabled selected>Select a category</option>
+            <% categories.forEach(category => { %>
+                <option value="<%= category.id %>"><%= category.name %></option>
+            <% }) %>
+        </select>
+    </div>
+
+    <div class="form-group">
+        <label for="releaseDateInput">Release Date</label>
+        <input type="date" class="form-control" id="releaseDateInput" name="releaseDate" required>
+    </div>
+
+    <div class="form-group">
+        <label for="coverUrlInput">Cover Image URL</label>
+        <input type="url" class="form-control" id="coverUrlInput" name="coverUrl" placeholder="Enter cover image URL" required>
+    </div>
+
+    <div class="form-group">
+        <label for="downloadUrlInput">Download URL</label>
+        <input type="url" class="form-control" id="downloadUrlInput" name="downloadUrl" placeholder="Enter download URL" required>
+    </div>
+
+    <button type="submit" class="btn btn-primary mb-5" data-request-id="<%= requestId %>">Create Game</button>
+</form>

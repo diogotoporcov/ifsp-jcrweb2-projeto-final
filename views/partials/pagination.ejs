@@ -1,0 +1,45 @@
+<!-- pagination.ejs -->
+<nav aria-label="Page navigation">
+    <ul class="pagination justify-content-center">
+        <!-- Previous button (<<) -->
+        <li class="page-item <%= currentPage <= 1 ? 'disabled' : '' %>">
+            <a class="page-link" href="<%= currentPage - 1 %><%= queryString %>" aria-disabled="<%= currentPage <= 1 ? 'true' : 'false' %>">&laquo;</a>
+        </li>
+
+        <% let startPage = currentPage - 1 > 1 ? currentPage - 1 : 1; %>
+        <% let endPage = currentPage + 2 < lastPage ? currentPage + 2 : lastPage; %>
+
+        <% if (startPage > 1) { %>
+            <li class="page-item">
+                <a class="page-link" href="1<%= queryString %>">1</a>
+            </li>
+            <% if (startPage > 1) { %>
+                <li class="page-item disabled">
+                    <span class="page-link">...</span>
+                </li>
+            <% } %>
+        <% } %>
+
+        <% for (let page = startPage; page <= endPage; page++) { %>
+            <li class="page-item <%= currentPage === page ? 'active' : '' %>">
+                <a class="page-link" href="<%= page %><%= queryString %>"><%= page %></a>
+            </li>
+        <% } %>
+
+        <% if (endPage < lastPage) { %>
+            <% if (endPage < lastPage) { %>
+                <li class="page-item disabled">
+                    <span class="page-link">...</span>
+                </li>
+            <% } %>
+            <li class="page-item">
+                <a class="page-link" href="<%= lastPage %><%= queryString %>"><%= lastPage %></a>
+            </li>
+        <% } %>
+
+        <!-- Next button (>>) -->
+        <li class="page-item <%= currentPage >= lastPage ? 'disabled' : '' %>">
+            <a class="page-link" href="<%= currentPage + 1 %><%= queryString %>" aria-disabled="<%= currentPage >= lastPage ? 'true' : 'false' %>">&raquo;</a>
+        </li>
+    </ul>
+</nav>

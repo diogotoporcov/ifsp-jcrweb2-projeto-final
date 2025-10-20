@@ -1,0 +1,64 @@
+<form id="editProfileForm" style="width: 100%; max-width: 600px; padding-left: 50px; padding-right: 50px;">
+    <h2>Edit Profile</h2>
+
+    <div class="form-group">
+        <label for="nameInput">Name</label>
+        <input type="text" class="form-control" id="nameInput" name="name" placeholder="Enter your name" value="<%= name %>" required>
+    </div>
+
+    <div class="form-group">
+        <label for="emailInput">Email</label>
+        <input type="email" class="form-control" id="emailInput" name="email" placeholder="Enter your email" value="<%= email %>" required>
+    </div>
+
+    <!-- Removed current password field -->
+
+    <div class="form-group">
+        <label for="passwordInput">New Password</label>
+        <input type="password" class="form-control" id="passwordInput" name="password" placeholder="Enter your new password">
+    </div>
+
+    <button type="submit" class="btn btn-primary mb-5">Update Profile</button>
+</form>
+
+<script defer>
+    document.getElementById("editProfileForm").addEventListener("submit", async (event) => {
+        event.preventDefault(); // Prevent the form from submitting normally
+
+        const userId = "<%= id %>"; // Replace with the actual user ID if dynamically provided
+        const formData = {
+            name: document.getElementById("nameInput").value.trim(),
+            email: document.getElementById("emailInput").value.trim(),
+            password: document.getElementById("passwordInput").value
+        };
+
+        if (!formData.name || !formData.email) {
+            alert("All fields are required.");
+            return;
+        }
+
+        try {
+            const response = await fetch(`http://localhost:80/api/users/${userId}`, {
+                method: "PATCH",
+                headers: {
+                    "Content-Type": "application/json",
+                },
+                body: JSON.stringify(formData),
+            });
+
+            if (response.ok) {
+                alert("Profile updated successfully!");
+                window.location.href = "/profile/<%= id %>"; // Redirect to profile page
+            } else if (response.status === 404) {
+                alert("User not found.");
+            } else if (response.status === 401) {
+                alert("Incorrect password.");
+            } else {
+                alert("Failed to update profile. Please try again.");
+            }
+        } catch (error) {
+            console.error("Error:", error);
+            alert("An unexpected error occurred.");
+        }
+    });
+</script>

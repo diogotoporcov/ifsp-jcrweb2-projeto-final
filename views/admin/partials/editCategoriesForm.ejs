@@ -1,0 +1,27 @@
+<form id="editCategoryForm" style="width: 100%; max-width: 600px; padding-left: 50px; padding-right: 50px;">
+    <h2>Edit Category</h2>
+
+    <div class="form-group">
+        <label for="categoryIdInput">Select a Category</label>
+        <select class="form-control" id="categoryIdInput" name="categoryId" required>
+            <option value="" disabled selected>Select a category</option>
+            <% categories.forEach(category => { %>
+                <option value="<%= category.id %>"><%= category.name %></option>
+            <% }) %>
+        </select>
+    </div>
+
+    <button type="submit" class="btn btn-primary mb-5">Edit Selected Category</button>
+</form>
+
+<script>
+    document.getElementById('editCategoryForm').addEventListener('submit', function(event) {
+        event.preventDefault();
+        const categoryId = document.getElementById('categoryIdInput').value;
+        if (!categoryId) {
+            alert('Please select a category.');
+            return;
+        }
+        window.location.href = `/admin/categories/edit/${categoryId}`;
+    });
+</script>

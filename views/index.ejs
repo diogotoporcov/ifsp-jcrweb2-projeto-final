@@ -1,0 +1,27 @@
+<%- include("partials/header", { title: "Index" }) %>
+
+<%- include("partials/navbar", { isAuthenticated, isAdmin, useMarginBottom: true }) %>
+
+<h6>Welcome to</h6>
+<h1>Games4All</h1>
+<section style="width: 66.66%; min-width: 350px; max-width: 800px; text-align: justify" class="mb-4">
+    <p>This is a public access website where you can find a wide variety of games to download for free. Browse through our collection and enjoy the options to play directly on your device. All games are available for anyone to download without the need for registration. Have fun!</p>
+</section>
+
+<h1 class="mb-4">Games 4 You:</h1>
+<div class="grid-container mb-5" style="width: 75%">
+    <% if (!Array.isArray(games) || games.length === 0) { %>
+        <h1>NO GAMES FOUND</h1>
+    <% } else { %>
+        <% games.forEach(game => { %>
+            <%- include("partials/game", { ...game, isAuthenticated: false }) %>
+        <% }); %>
+
+        <% const emptyCards = 4 - games.length; %>
+        <% for (let i = 0; i < emptyCards; i++) { %>
+            <div class="game-card" style="height: 0;"></div>
+        <% } %>
+    <% } %>
+</div>
+
+<%- include("partials/footer") %>

@@ -1,0 +1,17 @@
+<div class="game-card p-3 shadow mb-4" style="text-align: center">
+    <h1>Request <%= id %></h1>
+    <p>
+        <%= gameTitle %>
+        <br>
+        <a target="_blank" href="<%= gameWebsite %>">Game Website</a>
+    </p>
+
+    <% if (status === "PENDING") { %>
+        <div class="buttons" style="display: flex; flex-direction: row; justify-content: space-between;">
+            <a href="/admin/games/new?title=<%= gameTitle %>&requestId=<%= id %>" style="width: 45%; height: fit-content;">
+                <button class="approve-btn btn btn-success" type="button">Approve</button>
+            </a>
+            <button class="reject-btn btn btn-danger" type="button" style="width: 45%; height: fit-content;" onclick="rejectRequest(<%=id%>)">Reject</button>
+        </div>
+    <% } %>
+</div>

@@ -1,0 +1,359 @@
+[
+	{
+		"name": "Apex Legends",
+		"releaseDate": "2019-02-04",
+		"coverUrl": "https://cdn2.unrealengine.com/apex-legends-seven-things-to-know-to-get-yourself-ready-for-shockwave-the-all-new-season-3840x2160-fe0fd29ce1d7.png",
+		"description": "Apex Legends is a fast-paced battle royale game that emphasizes team coordination and unique character abilities. Set in the Titanfall universe, players select from a roster of distinct Legends, each with their own skills, and fight to be the last squad standing in a dynamic and ever-shifting arena.",
+		"category": "Battle Royale"
+	},
+	{
+		"name": "Fortnite",
+		"releaseDate": "2017-07-25",
+		"coverUrl": "https://cms-assets.xboxservices.com/assets/1f/9a/1f9a6095-bc5d-458a-b36c-20e8dbcb4df5.jpg?n=947963948_Sneaky-Slider-1084_1600x675.jpg",
+		"description": "Fortnite revolutionized the battle royale genre with its mix of building mechanics, vibrant visuals, and constantly evolving world. Players battle it out to survive, while gathering resources to construct structures and gain the upper hand over their enemies.",
+		"category": "Battle Royale"
+	},
+	{
+		"name": "Call of Duty: Warzone",
+		"releaseDate": "2020-03-10",
+		"coverUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhhbnE6sROhlqoNBXwgvLTfmpuBO5tNc_a4g&s",
+		"description": "Call of Duty: Warzone is a free-to-play battle royale that blends fast-paced combat with strategic team play. With a variety of weapons, vehicles, and mechanics, Warzone offers a dynamic experience as squads compete to be the last ones standing in a vast, ever-shrinking map.",
+		"category": "Battle Royale"
+	},
+	{
+		"name": "Overwatch 2",
+		"releaseDate": "2022-10-04",
+		"coverUrl": "https://blz-contentstack-images.akamaized.net/v3/assets/blt2477dcaf4ebd440c/blt541731ccba30847e/64a72f8a0204a71b672022e0/Game_Overview_Thumbnail.jpg?format=webply&quality=90",
+		"description": "Overwatch 2 takes the hero-based shooter experience to the next level, introducing new maps, characters, and modes. The game emphasizes teamwork, strategy, and fast-paced action, with players selecting heroes to battle in objective-based modes, each hero bringing unique abilities to the fight.",
+		"category": "Shooter"
+	},
+	{
+		"name": "Hollow Knight",
+		"releaseDate": "2017-02-24",
+		"coverUrl": "https://store-images.s-microsoft.com/image/apps.24270.13847644057609868.a4a91f76-8d1c-4e19-aa78-f4d27d2818fb.d96146d7-d00a-4db9-ad68-197b2f962a17?h=862&format=jpg",
+		"description": "Hollow Knight is a critically acclaimed Metroidvania game set in a beautifully hand-drawn, eerie underground world. Players control the mysterious knight as they explore, fight bosses, and uncover secrets in a sprawling, interconnected map filled with danger and wonder.",
+		"category": "Action-Adventure"
+	},
+	{
+		"name": "Red Dead Redemption 2",
+		"releaseDate": "2018-10-26",
+		"coverUrl": "https://image.api.playstation.com/vulcan/img/rnd/202011/1215/WyHa1BM3ISDVqYSEUMB9VZJs.png?w=440",
+		"description": "Red Dead Redemption 2 offers a deep, immersive open-world experience set in the American Wild West. Players assume the role of Arthur Morgan, an outlaw navigating a harsh and evolving world filled with moral dilemmas, action, and rich storytelling.",
+		"category": "Action-Adventure"
+	},
+	{
+		"name": "Starfield",
+		"releaseDate": "2023-09-06",
+		"coverUrl": "https://store-images.s-microsoft.com/image/apps.52870.13567343664224659.1eb6fdf9-8a0b-4344-a135-ab17dfa3c609.20ed1644-2c01-4d5a-b636-3d54ac941a1f?q=90&w=480&h=270",
+		"description": "Starfield is Bethesda's highly anticipated space RPG that invites players to explore the vastness of space, build their own ships, and uncover the mysteries of the universe. With a deep narrative and extensive customization options, Starfield promises a new frontier of gaming.",
+		"category": "RPG"
+	},
+	{
+		"name": "The Witcher 3: Wild Hunt",
+		"releaseDate": "2015-05-19",
+		"coverUrl": "https://store-images.s-microsoft.com/image/apps.46303.69531514236615003.534d4f71-03cb-4592-929a-b00a7de28b58.abbf704e-3676-4fb7-9f68-f4425de5df24?q=90&w=480&h=270",
+		"description": "The Witcher 3: Wild Hunt is an open-world RPG that follows the journey of Geralt of Rivia, a monster hunter, as he searches for his adopted daughter. Known for its rich narrative, complex characters, and vast open world, it has earned a place among the greatest RPGs of all time.",
+		"category": "RPG"
+	},
+	{
+		"name": "Resident Evil 4 (Remake)",
+		"releaseDate": "2023-03-24",
+		"coverUrl": "https://gaymeover.com.br/wp-content/uploads/2023/03/rermake-de-resident-evil-4.jpg",
+		"description": "Resident Evil 4 (Remake) revives the classic survival horror game with stunning graphics, modernized gameplay, and tense action. Players control Leon S. Kennedy as he embarks on a rescue mission in a rural European village, facing terrifying creatures and unraveling a sinister conspiracy.",
+		"category": "Survival Horror"
+	},
+	{
+		"name": "Sekiro: Shadows Die Twice",
+		"releaseDate": "2019-03-22",
+		"coverUrl": "https://www.gamewallpapers.com/download.php?img=wallpaper_sekiro_shadows_die_twice_01_1920x1080.jpg",
+		"description": "Sekiro: Shadows Die Twice is an action-adventure game from FromSoftware that combines precise swordplay with stealth mechanics. Set in a war-torn Japan, players control a shinobi named Sekiro as he seeks to rescue his kidnapped lord and seek revenge on his enemies in a brutal world filled with difficult challenges.",
+		"category": "Action-Adventure"
+	},
+	{
+		"name": "God of War Ragnarök",
+		"coverUrl": "https://tm.ibxk.com.br/2024/09/23/23141518094199.jpg?ims=750x",
+		"description": "God of War Ragnarök continues the epic saga of Kratos and Atreus, diving deep into Norse mythology. Players embark on a journey through breathtaking realms, facing gods and monsters in this action-packed, story-driven masterpiece.",
+		"category": "Action-Adventure",
+		"releaseDate": "2022-11-09"
+	},
+	{
+		"name": "Cyberpunk 2077",
+		"coverUrl": "https://assets1.ignimgs.com/2019/08/27/a-mercenary-on-the-rise-en-1566871767331.jpg",
+		"description": "Cyberpunk 2077 plunges players into the sprawling futuristic city of Night City, where they navigate a world of choices and consequences. With its gripping narrative, stunning visuals, and deep RPG mechanics, it offers an unparalleled sci-fi experience.",
+		"category": "RPG",
+		"releaseDate": "2020-12-10"
+	},
+	{
+		"name": "Elden Ring",
+		"coverUrl": "https://store-images.s-microsoft.com/image/apps.30323.14537704372270848.6ecb6038-5426-409a-8660-158d1eb64fb0.08703491-f5dc-4b00-bca6-486b7b293c17?q=90&w=336&h=200",
+		"description": "Elden Ring is an open-world action RPG that combines FromSoftware's challenging combat with a vast, immersive world. Players explore the Lands Between, unraveling its lore while battling formidable foes in a quest to become the Elden Lord.",
+		"category": "Action RPG",
+		"releaseDate": "2022-02-25"
+	},
+	{
+		"name": "Minecraft",
+		"coverUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBF0xKfs3TXWUaI6OOJTX8cf1VAVmoLy5nMQ&s",
+		"description": "Minecraft lets players unleash their creativity by building, exploring, and surviving in a blocky, pixelated world. Whether crafting magnificent structures or battling hostile mobs, it’s a sandbox of endless possibilities.",
+		"category": "Sandbox",
+		"releaseDate": "2011-11-18"
+	},
+	{
+		"name": "Among Us",
+		"coverUrl": "https://thecityvoice.org/wp-content/uploads/2020/10/Among-Us-Review-2.jpg",
+		"description": "Among Us is a multiplayer social deduction game where players work together to complete tasks aboard a spaceship while uncovering the impostors trying to sabotage the crew.",
+		"category": "Party",
+		"releaseDate": "2018-06-15"
+	},
+	{
+		"name": "Valorant",
+		"coverUrl": "https://cmsassets.rgpub.io/sanity/images/dsfx7636/news/aefe3c7dbe39ef1da3f4241f4c6b771c535038fc-1920x1080.jpg",
+		"description": "Valorant is a competitive first-person shooter that blends precise gunplay with unique hero abilities. Players form teams to attack or defend objectives in intense, strategic matches.",
+		"category": "Tactical Shooter",
+		"releaseDate": "2020-06-02"
+	},
+	{
+		"name": "League of Legends",
+		"coverUrl": "https://flowgames.gg/wp-content/uploads/2024/10/Senna-True-Damage-skin-em-promocao-no-League-of-Legends-1044x616.jpg",
+		"description": "League of Legends is a multiplayer online battle arena game where players team up to destroy the enemy's base while managing resources, strategy, and hero abilities.",
+		"category": "MOBA",
+		"releaseDate": "2009-10-27"
+	},
+	{
+		"name": "Diablo IV",
+		"coverUrl": "https://bnetcmsus-a.akamaihd.net/cms/blog_header/yz/YZIF52M2TT5K1684948861808.png",
+		"description": "Diablo IV returns players to the dark, gritty world of Sanctuary. With rich lore, challenging combat, and deep customization, it offers the ultimate dungeon-crawling experience.",
+		"category": "Action RPG",
+		"releaseDate": "2023-06-06"
+	},
+	{
+		"name": "The Legend of Zelda: Breath of the Wild",
+		"coverUrl": "https://i.pcmag.com/imagery/reviews/05kV0iHXtm9IkEu1PMkh9pX-4.fit_scale.size_760x427.v1569481406.jpg",
+		"description": "This open-world masterpiece lets players freely explore the vast kingdom of Hyrule, solve puzzles, and uncover secrets, all while battling the forces of Calamity Ganon.",
+		"category": "Action-Adventure",
+		"releaseDate": "2017-03-03"
+	},
+	{
+		"name": "Hades",
+		"coverUrl": "https://i.pinimg.com/originals/b6/9e/a4/b69ea4105246c5a492b799f0a4865ece.jpg",
+		"description": "Hades combines rogue-like gameplay with a gripping narrative set in the Greek Underworld. Players guide Zagreus as he fights to escape his father, Hades, and uncover the mysteries of his lineage.",
+		"category": "Rogue-like",
+		"releaseDate": "2020-09-17"
+	},
+	{
+		"name": "Genshin Impact",
+		"coverUrl": "https://wallpapers.com/images/hd/genshin-impact-background-59vyjqiowt84uhc3.jpg",
+		"description": "Genshin Impact is an action RPG with stunning visuals and a vast, open world. Players explore Teyvat, battle enemies, and uncover secrets while meeting diverse characters and unlocking powerful abilities.",
+		"category": "RPG",
+		"releaseDate": "2020-09-28"
+	},
+	{
+		"name": "Splatoon 3",
+		"coverUrl": "https://assets.nuuvem.com/image/upload/t_screenshot_full/v1/products/63052449ea1eec001318bc6e/screenshots/lzxjlylm9gts5ah4huti.jpg",
+		"description": "Splatoon 3 takes the franchise's colorful, ink-based combat to new heights. Players battle it out in turf wars, aiming to cover the arena with their team's ink while outmaneuvering opponents.",
+		"category": "Shooter",
+		"releaseDate": "2022-09-09"
+	},
+	{
+		"name": "FIFA 23",
+		"coverUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8BM66WP5WMzTLWD8MYj6afkn2hTiNmkd3tA&s",
+		"description": "FIFA 23 offers the ultimate soccer experience, blending realistic gameplay, stunning graphics, and in-depth team management across various modes, including career, ultimate team, and more.",
+		"category": "Sports",
+		"releaseDate": "2022-09-30"
+	},
+	{
+		"name": "Animal Crossing: New Horizons",
+		"coverUrl": "https://upload.wikimedia.org/wikipedia/en/thumb/1/1f/Animal_Crossing_New_Horizons.jpg/220px-Animal_Crossing_New_Horizons.jpg",
+		"description": "Animal Crossing: New Horizons provides a relaxing escape as players build their dream island, befriend charming villagers, and craft a personalized paradise.",
+		"category": "Simulation",
+		"releaseDate": "2020-03-20"
+	},
+	{
+		"name": "Assassin’s Creed Valhalla",
+		"coverUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202006/1520/EDtkdijFRwbmGKk1G9lrDoEF.png",
+		"description": "Dive into Viking history with Assassin’s Creed Valhalla, where players lead a Norse clan through raids, battles, and alliances in their quest for a new homeland.",
+		"category": "Action",
+		"releaseDate": "2020-11-10"
+	},
+	{
+		"name": "Dead by Daylight",
+		"coverUrl": "https://cdn1.epicgames.com/offer/611482b8586142cda48a0786eb8a127c/EGS_DeadbyDaylight_BehaviourInteractive_S1_2560x1440-a32581cf9948a9a2e24b2ff15c1577c7",
+		"description": "Dead by Daylight pits four survivors against one deadly killer in a tense, asymmetrical multiplayer horror experience where every choice counts.",
+		"category": "Horror",
+		"releaseDate": "2016-06-14"
+	},
+	{
+		"name": "Battlefield 2042",
+		"coverUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202305/2515/0ca4a6fb1b87996a9f8b79fc16a8c99dcd24bcf5b99813e6.png",
+		"description": "Battlefield 2042 offers massive-scale multiplayer combat with dynamic weather systems, futuristic weaponry, and an emphasis on team strategy and large-scale battles.",
+		"category": "Shooter",
+		"releaseDate": "2021-11-19"
+	},
+	{
+		"name": "Fall Guys",
+		"coverUrl": "https://cdn1.epicgames.com/offer/50118b7f954e450f8823df1614b24e80/FGSS04_KeyArt_OfferImagePortrait_1200x1600_1200x1600-4bd46574e78464352e1f2c55714701f7",
+		"description": "Fall Guys is a chaotic battle royale party game where players compete in whacky, obstacle-filled rounds to be the last one standing in this adorable, physics-based challenge.",
+		"category": "Battle Royale",
+		"releaseDate": "2020-08-04"
+	},
+	{
+		"name": "Horizon Forbidden West",
+		"coverUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202107/3100/ki0STHGAkIF06Q4AU8Ow4OkV.png",
+		"description": "Horizon Forbidden West is an open-world action RPG where players control Aloy, a skilled hunter, as she explores a post-apocalyptic world filled with robotic creatures and ancient mysteries.",
+		"category": "RPG",
+		"releaseDate": "2022-02-18"
+	},
+	{
+		"name": "Deathloop",
+		"coverUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202007/1617/Fv4asO4zbdqL83hiL9COTlWZ.png",
+		"description": "Deathloop combines first-person shooting with time-bending mechanics. Players must break a mysterious time loop while hunting down targets, all while experimenting with unique powers and abilities.",
+		"category": "Action",
+		"releaseDate": "2021-09-14"
+	},
+	{
+		"name": "Ghost of Tsushima",
+		"coverUrl": "https://upload.wikimedia.org/wikipedia/pt/d/dc/Ghost_of_Tsushima_capa.png",
+		"description": "Ghost of Tsushima is a samurai action-adventure set in feudal Japan. Players take on the role of Jin Sakai, a samurai who must adapt to new combat styles to protect his homeland from Mongol invaders.",
+		"category": "Action",
+		"releaseDate": "2020-07-17"
+	},
+	{
+		"name": "Metro Exodus",
+		"coverUrl": "https://store-images.s-microsoft.com/image/apps.17469.65642028844779555.c518e652-fc85-4d6e-99a2-3e9ae1656a91.6cace333-df13-4178-a46d-5938de4654a2",
+		"description": "Metro Exodus is a first-person shooter that blends survival horror with a gripping narrative. Set in a post-apocalyptic Russia, players must explore open-world environments while battling mutant creatures and hostile factions.",
+		"category": "Shooter",
+		"releaseDate": "2019-02-15"
+	},
+	{
+		"name": "Dying Light 2",
+		"coverUrl": "https://gamefm.com.br/wp-content/uploads/2024/05/dying-light-2-stay-human-analise-capa.jpg",
+		"description": "Dying Light 2 is a first-person action game set in a sprawling, zombie-infested world. Players navigate the city using parkour and combat, making choices that shape the story and influence the world.",
+		"category": "Action",
+		"releaseDate": "2022-02-04"
+	},
+	{
+		"name": "Psychonauts 2",
+		"coverUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202106/2819/JhBfD9AImf683A0sAlIX8YaR.png",
+		"description": "Psychonauts 2 follows Razputin as he joins the international psychic spy agency. With quirky humor and imaginative environments, players solve puzzles and explore the minds of various characters.",
+		"category": "Platformer",
+		"releaseDate": "2021-08-25"
+	},
+	{
+		"name": "The Outer Worlds",
+		"coverUrl": "https://image.api.playstation.com/vulcan/img/cfn/11307wMjfgx5P1og84rPU_f7JRWHhWnbDWqpjfHfMPGtwxykE12sZmu8C7n0XrhYwLTdxcQyXwH4Jy4JpS67tQd5Gl0Kd5Rz.png",
+		"description": "The Outer Worlds is a sci-fi RPG set in an alternate future. Players navigate a world where mega-corporations control the colonies, making decisions that impact the story in a retro-futuristic universe.",
+		"category": "RPG",
+		"releaseDate": "2019-10-25"
+	},
+	{
+		"name": "Forza Horizon 5",
+		"coverUrl": "https://s2-techtudo.glbimg.com/9PVVgqcWou-lQmKLQJA4wepqwsQ=/0x0:2400x1350/600x0/smart/filters:gifv():strip_icc()/i.s3.glbimg.com/v1/AUTH_08fbf48bc0524877943fe86e43087e7a/internal_photos/bs/2021/o/F/TT2xyvRXuQCXuIJ3nC4Q/forzahorizon5-keyart-horiz-rgb-final.jpg",
+		"description": "Forza Horizon 5 offers a thrilling open-world racing experience set in a beautifully rendered version of Mexico. Players can race, customize cars, and explore diverse landscapes in this dynamic racing game.",
+		"category": "Racing",
+		"releaseDate": "2021-11-09"
+	},
+	{
+		"name": "Tales of Arise",
+		"coverUrl": "https://image.api.playstation.com/vulcan/img/rnd/202107/2321/AEsEfC42YwowOdvJ1GXZqhhS.png",
+		"description": "Tales of Arise is an action RPG that tells the story of two characters from different worlds, each struggling to break free from their oppressors. Featuring real-time combat and an emotional narrative, it offers an immersive experience.",
+		"category": "RPG",
+		"releaseDate": "2021-09-10"
+	},
+	{
+		"name": "Nier: Automata",
+		"coverUrl": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto:best/f_auto/dpr_2.0/ncom/software/switch/70010000045182/74fb568c43f9c43895db89d4ebb2b510894de7141b066b953aebda427a46af87",
+		"description": "Nier: Automata blends action combat with a profound narrative about humanity, artificial intelligence, and the nature of existence. Players control androids as they battle alien machines in a post-apocalyptic world.",
+		"category": "Action",
+		"releaseDate": "2017-02-23"
+	},
+	{
+		"name": "Resident Evil Village",
+		"coverUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202101/0812/FkzwjnJknkrFlozkTdeQBMub.png",
+		"description": "Resident Evil Village is the eighth installment in the iconic survival horror series. Players control Ethan Winters as he explores a mysterious, gothic village filled with terrifying enemies and puzzles.",
+		"category": "Survival Horror",
+		"releaseDate": "2021-05-07"
+	},
+	{
+		"name": "Control",
+		"coverUrl": "https://cdn1.epicgames.com/offer/calluna/Control_Portrait_Storefront_1200X1600_1200x1600-456c920cae7a0aa9b36670cd5e1237a1",
+		"description": "Control is a supernatural action-adventure game where players explore a mysterious government building known as the Federal Bureau of Control. Using telekinesis and other powers, players uncover the secrets behind strange phenomena.",
+		"category": "Action-Adventure",
+		"releaseDate": "2019-08-27"
+	},
+	{
+		"name": "The Last of Us Part II",
+		"coverUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/2618/Y02ljdBodKFBiziorYgqftLE.png",
+		"description": "The Last of Us Part II is an emotional, narrative-driven action-adventure game. Players control Ellie as she navigates a post-apocalyptic world, struggling with themes of vengeance and loss.",
+		"category": "Action-Adventure",
+		"releaseDate": "2020-06-19"
+	},
+	{
+		"name": "Star Wars Jedi: Fallen Order",
+		"coverUrl": "https://image.api.playstation.com/vulcan/img/rnd/202105/1714/WHeOu95nW2SZQy6H5IKgE2Bg.png",
+		"description": "Star Wars Jedi: Fallen Order is an action-adventure game set in the Star Wars universe. Players control Cal Kestis, a young Jedi who must survive after Order 66 and uncover the secrets of the galaxy.",
+		"category": "Action-Adventure",
+		"releaseDate": "2019-11-15"
+	},
+	{
+		"name": "Final Fantasy VII Remake",
+		"coverUrl": "https://upload.wikimedia.org/wikipedia/pt/0/09/Final_Fantasy_VII_Remake_capa.png",
+		"description": "Final Fantasy VII Remake reimagines the classic RPG with stunning graphics and modernized gameplay. Players follow Cloud Strife and his allies as they fight against the mega-corporation Shinra and confront the mysterious Sephiroth.",
+		"category": "RPG",
+		"releaseDate": "2020-04-10"
+	},
+	{
+		"name": "Resident Evil 2 Remake",
+		"coverUrl": "https://image.api.playstation.com/vulcan/ap/rnd/202206/0204/uDFoGvnMTTCLVmTwjj0njGWC.png",
+		"description": "Resident Evil 2 Remake revitalizes the classic survival horror game with updated graphics and gameplay. Players control Leon S. Kennedy and Claire Redfield as they survive the zombie-infested Raccoon City.",
+		"category": "Survival Horror",
+		"releaseDate": "2019-01-25"
+	},
+	{
+		"name": "Bloodborne",
+		"coverUrl": "https://image.api.playstation.com/vulcan/img/rnd/202010/2614/Sy5e8DmeKIJVjlAGraPAJYkT.png",
+		"description": "Bloodborne is a dark, atmospheric action RPG where players explore the haunted city of Yharnam. Combat is fast-paced and punishing, as players uncover secrets and battle nightmarish creatures.",
+		"category": "RPG",
+		"releaseDate": "2015-03-24"
+	},
+	{
+		"name": "Sea of Thieves",
+		"coverUrl": "https://seaofthieves.wiki.gg/images/thumb/1/14/Sea_of_Thieves_cover_art.jpg/1200px-Sea_of_Thieves_cover_art.jpg",
+		"description": "Sea of Thieves is an open-world pirate adventure where players can sail the seas, hunt for treasure, and engage in epic naval battles. The game focuses on cooperative multiplayer and exploration.",
+		"category": "Action-Adventure",
+		"releaseDate": "2018-03-20"
+	},
+	{
+		"name": "Monster Hunter: World",
+		"coverUrl": "https://shared.cloudflare.steamstatic.com/store_item_assets/steam/apps/582010/capsule_616x353.jpg?t=1730268377",
+		"description": "Monster Hunter: World is an action RPG where players hunt down massive monsters in a beautifully crafted world. Players can use a variety of weapons and tactics to take down powerful creatures.",
+		"category": "RPG",
+		"releaseDate": "2018-01-26"
+	},
+	{
+		"name": "The Evil Within 2",
+		"coverUrl": "https://cdn1.epicgames.com/offer/5891aa5c4c6f4aabbf555a679e02cfb9/EGS_TheEvilWithin2_TangoGameworks_S1_2560x1440-c87f377e1990d84a98db5fb4836af9a9",
+		"description": "The Evil Within 2 is a psychological horror game that follows Sebastian Castellanos as he navigates a nightmarish world filled with horrific creatures. With a blend of stealth and action, the game delves into the protagonist's psyche.",
+		"category": "Survival Horror",
+		"releaseDate": "2017-10-13"
+	},
+	{
+		"name": "Hitman 3",
+		"coverUrl": "https://cdn1.epicgames.com/offer/ed55aa5edc5941de92fd7f64de415793/EGS_HITMANWorldofAssassination_IOInteractiveAS_Bundles_S2_1200x1600-1f5eb0ca3e8855875b9f0757748337b4",
+		"description": "Hitman 3 is a stealth-based action game where players assume the role of Agent 47, an elite contract killer. The game challenges players to assassinate targets in creative ways while navigating complex environments.",
+		"category": "Action",
+		"releaseDate": "2021-01-20"
+	},
+	{
+		"name": "Doom Eternal",
+		"coverUrl": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto:best/f_auto/dpr_2.0/ncom/software/switch/70070000011025/09fde58766118f7aec9f6ff30f3a8d6e7ba37ace336e79097643431c911d99c1",
+		"description": "Doom Eternal is a fast-paced first-person shooter that pits players against waves of demons in an intense, non-stop action experience. With new weapons, powers, and devastating combat mechanics, players fight to save humanity.",
+		"category": "Shooter",
+		"releaseDate": "2020-03-20"
+	},
+	{
+		"name": "The Elder Scrolls V: Skyrim",
+		"coverUrl": "https://upload.wikimedia.org/wikipedia/pt/a/aa/The_Elder_Scrolls_5_Skyrim_capa.png",
+		"description": "The Elder Scrolls V: Skyrim is an open-world RPG set in the frozen land of Tamriel. Players assume the role of the Dragonborn, a hero chosen by fate, to stop the return of the dragon Alduin and uncover the mysteries of the ancient world.",
+		"category": "RPG",
+		"releaseDate": "2011-11-11"
+	}
+]

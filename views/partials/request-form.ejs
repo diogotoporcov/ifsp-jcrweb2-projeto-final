@@ -1,0 +1,48 @@
+<form id="requestForm" style="width: 100%; max-width: 600px; padding-left: 50px; padding-right: 50px;">
+    <div class="form-group">
+        <label for="titleInput">Game Title</label>
+        <input type="text" class="form-control" id="titleInput" name="gameTitle" placeholder="Enter title" required>
+    </div>
+
+    <div class="form-group">
+        <label for="websiteInput">Official Game Website</label>
+        <input type="url" class="form-control" id="websiteInput" name="gameWebsite" placeholder="Enter website" required>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Send Request</button>
+</form>
+
+<script defer>
+    document.getElementById('requestForm').addEventListener('submit', function(event) {
+        event.preventDefault();  // Prevent the form from submitting normally
+
+        const gameTitle = document.getElementById('titleInput').value;
+        const gameWebsite = document.getElementById('websiteInput').value;
+
+        // Create a JSON object to send
+        const data = {
+            gameTitle: gameTitle,
+            gameWebsite: gameWebsite
+        };
+
+        fetch('/api/requests', {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json', // Indicate that the body is JSON
+            },
+            body: JSON.stringify(data), // Convert the JSON object to a string
+        })
+            .then(response => {
+                if (response.ok) {
+                    alert('Game was successfully requested.');
+                    window.location.href = '/';
+                } else {
+                    alert('Fail');
+                }
+            })
+            .catch(error => {
+                alert('Fail');
+                console.error('Error:', error);
+            });
+    });
+</script>

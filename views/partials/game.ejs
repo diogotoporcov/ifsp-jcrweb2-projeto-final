@@ -1,0 +1,18 @@
+<div class="game-card p-3 shadow">
+    <% if (isAuthenticated)  { %>
+        <%- include("like-button", { id, userId, isFavorited } ) %>
+    <% } %>
+
+    <figure class="game-cover">
+        <div class="fig-img">
+            <a href="/game/<%=id%>">
+                <img src="<%= coverUrl %>" alt="<%= title %>">
+            </a>
+        </div>
+        <figcaption class="truncated-text-1">
+            <h3 class="game-title"><%= title %></h3>
+        </figcaption>
+    </figure>
+
+    <p class="truncated-text-5"><%= description %></p>
+</div>
