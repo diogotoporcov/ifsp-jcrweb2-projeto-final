@@ -1,3 +1,5 @@
+> **Nota:** Esse projeto foi desenvolvido no segundo semestre de 2024.
+
 # Projeto Web2 - Site de Jogos
 
 Este projeto utiliza [Node.js](https://nodejs.org/) para a criação de uma aplicação com banco de dados MySQL. Siga as instruções abaixo para preparar o ambiente e executar o projeto.
